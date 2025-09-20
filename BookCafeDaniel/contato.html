@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Contato - BookCafe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Entre em Contato com o BookCafe</h1>
+  <p>Preencha o formulário abaixo e entraremos em contato em breve:</p>
+
+  <!-- Formulário -->
+  <form action="cadastro.html" method="GET">
+    <label for="nome">Nome:</label><br>
+    <input type="text" id="nome" name="nome" required><br><br>
+
+    <label for="email">E-mail:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="mensagem">Mensagem:</label><br>
+    <textarea id="mensagem" name="mensagem" rows="4" cols="40" required></textarea><br><br>
+
+    <label for="desconto">Selecione o Desconto gratuito</label>
+    <select name="desconto" id="desconto" required>
+        <option value="">-- Escolha uma Opção --</option>
+        <option value="cafe">40% de cashback para primeira compra</option>
+        <option value="frete">Frete Grátis para Produtos acima de 10$</option>
+        <option value="livro">100% de cashback para compra de um livro</option>
+    </select> <br><br>
+    
+
+    <input type="submit" value="Enviar">
+  </form>
+
+  <br>
+  <a href="index.html">Voltar para a página inicial</a>
+</body>
+</html>
